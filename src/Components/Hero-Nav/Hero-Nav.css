@@ -1,0 +1,27 @@
+#navbar{
+    background: #121212;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 30px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    width:100%;
+}
+
+#navbar button{
+    padding: 8px 15px;
+}
+
+@media (max-width : 500px) {
+    #navbar a{
+        display: none;
+    }
+}
+
+nav p{
+    color: white;
+}

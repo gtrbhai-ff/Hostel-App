@@ -1,0 +1,82 @@
+h1 {
+    text-align: center;
+    margin: auto;
+}
+
+#underline {
+    text-align: center;
+    width: 100px;
+    margin: auto;
+}
+
+#sub-title {
+    text-align: center;
+    width: 50%;
+    font-size: 13px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+#btn {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#btn span {
+    color: gray;
+}
+
+button {
+    padding: 8px 15px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background: rgb(223, 219, 219);
+}
+
+#hostel-dis {
+    font-size: 13px
+}
+
+#title-star {
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+}
+
+#title-star h2 {
+    text-align: center;
+}
+
+#title-star p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  position: relative;
+  bottom: 7px;
+  font-size: 12px;
+  text-align: center;
+}
+
+#title-star img{
+    width: 12px;
+}
+
+#container{
+    transition: 3s;
+}
+
+#container:hover{
+    transform: scale(1.05);
+}
+
+#room{
+    cursor: pointer;
+}

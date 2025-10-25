@@ -1,0 +1,46 @@
+.title{
+    position: absolute;
+    bottom: 50%;              /* Position halfway from bottom */
+    left: 5%;                 /* Offset from left */
+    transform: translateY(50%); /* Perfect vertical centering */
+    color: #ffffff;           /* White text for contrast */
+    font-size: 3rem;          /* Around Tailwind's text-5xl */
+    font-weight: 800;         /* Extra bold */
+    line-height: 1.5;         /* Tight spacing for heading */
+    letter-spacing: 1px;      /* Slight spacing between letters */
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6); /* Glow for visibility */
+    width: 60% ;    
+}
+
+.sub-title{
+    position: absolute;
+    bottom: 28%;              /* Position halfway from bottom */
+    left: 5%; 
+    width: 40%;
+    color: #ffffff;
+    font-size: smaller
+} 
+
+.btn{
+    position: absolute;
+    bottom: 15%;              /* Position halfway from bottom */
+    left: 5%; 
+    color: #ffffff;
+    cursor: pointer;
+    padding: 10px 20px;
+    background: #1a1818;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+.btn:hover{
+    background: #000000;
+}
+
+#nav-menu a, #name{
+    color: white;
+}
+
+#nav-menu a:hover{
+    color: lightgray;
+}
